@@ -1,0 +1,5 @@
+pyodbc
+sqlalchemy
+notion-client
+python-dotenv
+anthropic
